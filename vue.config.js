@@ -19,6 +19,7 @@ module.exports = {
         '@core': path.resolve(__dirname, 'src/@core'),
         '@validations': path.resolve(__dirname, 'src/@core/utils/validations/validations.js'),
         '@axios': path.resolve(__dirname, 'src/libs/axios'),
+        '@vue/composition-api': path.resolve(__dirname, 'src/composition-api-shim.js'),
       },
     },
   },
@@ -47,6 +48,9 @@ module.exports = {
   transpileDependencies: ['vue-echarts', 'resize-detector'],
   devServer: {
     host: '0.0.0.0',
-    disableHostCheck: true,
+    allowedHosts: 'all',
+    client: {
+      webSocketURL: 'auto://0.0.0.0:0/ws',
+    },
   },
 }

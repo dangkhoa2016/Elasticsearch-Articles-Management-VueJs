@@ -6,7 +6,7 @@ export default {
     windowWidth: 0,
     shallShowOverlay: false,
     confirmMessage: '',
-    endpoint: 'https://3000-coffee-antlion-zi0929v1.ws-us25.gitpod.io',
+    endpoint: 'https://obscure-space-couscous-49qrvqxx5g279x7-3000.app.github.dev',
   },
   getters: {
     currentBreakPoint: state => {
